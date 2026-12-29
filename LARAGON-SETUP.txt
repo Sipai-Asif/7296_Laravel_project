@@ -1,0 +1,10 @@
+LARAGON ME CHALANE KE STEPS
+1. Folder "my-Bonafide-app" ko C:\laragon\www\ me rakho (purana folder pehle delete kar do).
+2. Laragon -> "Start All".
+3. Database "my_bonafide_app" banao (Laragon -> Database -> HeidiSQL).
+4. Laragon -> Terminal:
+      cd C:\laragon\www\my-Bonafide-app
+      php artisan migrate:fresh --seed
+   (migrate:fresh purane tables hata kar naye banata hai, --seed se 3 sample students aa jate hain)
+5. Browser:  http://my-bonafide-app.test
+   ya terminal me:  php artisan serve   ->  http://127.0.0.1:8000
